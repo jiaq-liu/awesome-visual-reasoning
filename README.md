@@ -561,6 +561,15 @@ Foundation models that support both multimodal understanding and visual generati
 | --- | --- | --- | --- | --- | --- |
 | [Emerging Properties in Unified Multimodal Pretraining](https://arxiv.org/abs/2505.14683) | 2025-05 | arXiv | Parametric | Pretraining | [GitHub](https://github.com/ByteDance-Seed/Bagel)<br>![Star](https://img.shields.io/github/stars/ByteDance-Seed/Bagel.svg?style=social&label=Star) |
 
+<details>
+<summary>More papers (1)</summary>
+
+| Paper | Date | Venue | Adaptation | Training / Optimization | Code |
+| --- | --- | --- | --- | --- | --- |
+| [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) | 2026-10 | arXiv | Parametric | Pretraining + RL | — |
+
+</details>
+
 ## Agent Skills & Planning
 
 Methods centered on reusable experience, skill evolution, or visual plans. Skill systems can support understanding, generation, and broader agent tasks.
